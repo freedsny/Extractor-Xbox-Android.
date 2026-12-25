@@ -9,7 +9,11 @@ Sirve, por ejemplo, para **Halo 2 (native port)**, que pide una carpeta con `def
 1. Descarga el APK de la [última versión](../../releases/latest) e instálalo.
 2. **Elegir la imagen del disco**: tu `.iso`.
 3. **Elegir dónde guardar**: por ejemplo, una carpeta nueva en Descargas.
-4. **Extraer**. Deja la app abierta; la pantalla se queda encendida.
+4. Elige qué hacer:
+   - **Extraer todo**: saca todos los archivos con sus carpetas.
+   - **Ver archivos y elegir**: recorre las carpetas del disco, mira tamaños, marca archivos o carpetas enteras y toca **Exportar**. Se guardan con las mismas carpetas que tienen en el disco.
+
+Deja la app abierta mientras copia; la pantalla se queda encendida.
 
 Crea dentro una carpeta con el nombre de la imagen. Si se corta, dale a Extraer otra vez: los archivos que ya estaban completos se saltan.
 La carpeta `$SystemUpdate` (actualización del sistema de la Xbox) no se copia.
